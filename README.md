@@ -4,33 +4,23 @@ It shall NOT be edited by hand.
 -->
 
 <h1>
-  <img src="logos/bearblog.png" width="32px" alt="Logo of Bear Blog">
+  <img src="https://raw.githubusercontent.com/quartztester/bearblog_ynh/master/logos/bearblog.png" width="32px" alt="Logo of Bear Blog">
   Bear Blog, packaged for YunoHost
 </h1>
 
 Publish minimalist Markdown blogs, one per user, on subdomains
 
 [![🌐 Official app website](https://img.shields.io/badge/Official_app_website-darkgreen?style=for-the-badge)](https://bearblog.dev)
-[![Version: 2026.10.21~ynh1](https://img.shields.io/badge/Version-2026.10.21~ynh1-4f9642?style=for-the-badge)](https://ci-apps.yunohost.org/ci/apps/bearblog/)
+![Version: 2026.10.21~ynh1](https://img.shields.io/badge/Version-2026.10.21~ynh1-rgb(18,138,11)?style=for-the-badge)
 
 <div align="center">
+<a href="https://apps.yunohost.org/app/bearblog"><img height="100px" src="https://github.com/YunoHost/yunohost-artwork/raw/refs/heads/main/badges/neopossum-badges/badge_more_info_on_the_appstore.svg"/></a>
 <a href="https://github.com/quartztester/bearblog_ynh/issues"><img height="100px" src="https://github.com/YunoHost/yunohost-artwork/raw/refs/heads/main/badges/neopossum-badges/badge_report_an_issue.svg"/></a>
 </div>
 
 ## 📦 Developer info
 
 🛠️ Upstream Bear Blog repository: <https://github.com/HermanMartinus/bearblog>
-
-Pull requests are welcome and should target the `testing` branch.
-
-The `testing` branch can be tested using:
-```
-# fresh install:
-sudo yunohost app install https://github.com/quartztester/bearblog_ynh/tree/testing
-
-# upgrade an existing install:
-sudo yunohost app upgrade bearblog -u https://github.com/quartztester/bearblog_ynh/tree/testing
-```
 
 ### 📚 App packaging documentation
 

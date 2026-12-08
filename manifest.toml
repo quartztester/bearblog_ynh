@@ -67,6 +67,12 @@ ram.runtime = "200M"
     arm64.url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261110/cpython-3.13.18%2B20261110-aarch64-unknown-linux-gnu-install_only_stripped.tar.gz"
     arm64.sha256 = "55c00325f7c1fddf325dfc621aabdfbbac4dc54adda224af88ec411dc12db239"
     in_subdir = false
+    autoupdate.strategy = "latest_github_release"
+    autoupdate.upstream = "https://github.com/astral-sh/python-build-standalone"
+    # pin the 3.13 series; exact triple so x86_64_v2/v3/v4 and musl do not match
+    [resources.sources.cpython.autoupdate.asset]
+    amd64 = '^cpython-3\.13\.\d+\+\d{8}-x86_64-unknown-linux-gnu-install_only_stripped\.tar\.gz$'
+    arm64 = '^cpython-3\.13\.\d+\+\d{8}-aarch64-unknown-linux-gnu-install_only_stripped\.tar\.gz$'
 
     [resources.system_user]
 
